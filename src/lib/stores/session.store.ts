@@ -1,6 +1,7 @@
 import { getPublicReiverrApi } from '$lib/apis/reiverr/reiverr-api';
 import { AxiosError } from 'axios';
 import { createLocalStorageStore } from './localstorage.store';
+import { user } from './user.store';
 
 export interface Session {
 	id: string;
@@ -21,6 +22,7 @@ function useSessions() {
 	}
 
 	async function addSession(baseUrl: string, name: string, password: string, activate = true) {
+		console.log(name, password, baseUrl)
 		const res = await getPublicReiverrApi(baseUrl)
 			.api.signIn({ name, password })
 			.catch((e: AxiosError) => {

@@ -1,5 +1,5 @@
+import NotificationStack from '$lib/components/Notifications/NotificationStack.svelte';
 import { writable } from 'svelte/store';
-import Notification from '$lib/components/Notification/Notification.svelte';
 
 /**
  * @deprecated
@@ -71,7 +71,7 @@ export const notificationStack = createNotificationStack();
  * @deprecated
  */
 export function createErrorNotification(title: string, details: string, type = 'error') {
-	return notificationStack.create(Notification, {
+	return notificationStack.create(NotificationStack, {
 		type,
 		title,
 		description: details

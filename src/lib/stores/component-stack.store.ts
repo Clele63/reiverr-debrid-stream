@@ -1,18 +1,18 @@
 import { createStoreContext } from '$lib/utils';
-import { type ComponentProps, type ComponentType, type SvelteComponentTyped } from 'svelte';
+import { type ComponentProps, type Component } from 'svelte';
 import { derived, get, writable } from 'svelte/store';
 
-export type ComponentPage<T extends SvelteComponentTyped = SvelteComponentTyped> = {
+export type ComponentPage<T extends Component = Component> = {
 	id: symbol;
 	group: symbol;
-	component: ComponentType<T>;
+	component: T;
 	props: ComponentProps<T>;
 };
 
 export type ComponentStackStore = ReturnType<typeof useComponentStack>;
 
 export function useComponentStack<P extends Record<string, unknown>>(initial?: {
-	component: ComponentType<SvelteComponentTyped<P>>;
+	component: Component<P>;
 	props: P;
 	group?: symbol | undefined;
 }) {
@@ -32,7 +32,7 @@ export function useComponentStack<P extends Record<string, unknown>>(initial?: {
 	}
 
 	function create<P extends Record<string, unknown>>(
-		component: ComponentType<SvelteComponentTyped<P>>,
+		component: Component<P>,
 		props: P,
 		group: symbol | undefined = undefined
 	) {

@@ -1,6 +1,7 @@
 // import { generateApi } from 'swagger-typescript-api';
 import './app.css';
 import App from './App.svelte';
+import { mount } from 'svelte';
 
 // if (import.meta.env.MODE === 'development') {
 // 	console.log('Generating API');
@@ -16,10 +17,10 @@ import App from './App.svelte';
 // 	});
 // }
 
-const app = new App({
+const app = mount(App, {
 	// eslint-disable-next-line @typescript-eslint/ban-ts-comment
 	// @ts-expect-error
-	target: document.getElementById('app')
+	target: document.getElementById("app")
 });
 
 export default app;

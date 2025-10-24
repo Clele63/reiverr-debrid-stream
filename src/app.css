@@ -1,118 +1,50 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-a {
-	@apply hover:text-amber-200;
-}
+@theme {
+	--font-family-sans: 'Montserrat', sans-serif;
+	--font-family-display: 'Montserrat', system-ui, sans-serif;
 
-.placeholder {
-	@apply bg-zinc-700 bg-opacity-40 animate-pulse;
-}
+	--color-darken: #07050166;
+	--color-lighten: #fde68a20;
+	--color-highlight-foreground: #f6c304;
+	--color-highlight-background: #161517;
 
-.placeholder-image {
-	@apply bg-zinc-700 bg-opacity-75;
-}
+	--color-primary-50: hsl(40, 60%, 95%);
+	--color-primary-100: hsl(40, 60%, 90%);
+	--color-primary-200: hsl(40, 60%, 80%);
+	--color-primary-300: hsl(40, 60%, 70%);
+	--color-primary-400: hsl(40, 60%, 65%);
+	--color-primary-500: hsl(40, 60%, 55%);
+	--color-primary-600: hsl(40, 30%, 24%);
+	--color-primary-700: hsl(40, 30%, 18%);
+	--color-primary-800: hsl(40, 20%, 12%);
+	--color-primary-900: hsl(40, 20%, 8%);
+	--color-primary-950: hsl(40, 20%, 4%);
 
-.placeholder-text {
-	@apply bg-zinc-700 bg-opacity-40 animate-pulse text-transparent rounded-lg select-none;
-}
+	--color-secondary-50: hsl(40, 12%, 95%);
+	--color-secondary-100: hsl(40, 12%, 90%);
+	--color-secondary-200: hsl(40, 12%, 80%);
+	--color-secondary-300: hsl(40, 12%, 70%);
+	--color-secondary-400: hsl(40, 12%, 65%);
+	--color-secondary-500: hsl(40, 12%, 55%);
+	--color-secondary-600: hsl(40, 8%, 30%);
+	--color-secondary-700: hsl(40, 8%, 20%);
+	--color-secondary-800: hsl(40, 8%, 12%);
+	--color-secondary-900: hsl(40, 8%, 7%);
+	--color-secondary-950: hsl(40, 8%, 4%);
 
-/*html:not([data-useragent*="Tizen"]) .selectable, html:not([data-useragent*="Tizen"]) .selectable-offset {*/
-/*    @apply focus-visible:outline-2;*/
-/*}*/
+	@keyframes timer {
+		'0%': { width: '0%' }
+		'100%': { width: '100%' }
+	}
+	
+	@keyframes marquee {
+		'10%': { transform: 'translateX(0)' }
+		'90%': { transform: 'translateX(100%)' }
+	}
 
-/*html[data-useragent*="Tizen"] .selectable, html[data-useragent*="Tizen"] .selectable-offset {*/
-/*    @apply focus-within:outline-2;*/
-/*}*/
-
-/*.selectable, .selectable-offset {*/
-/*    @apply outline outline-0 outline-primary-500*/
-/*}*/
-
-/*.selectable {*/
-/*	@apply outline-offset-[-2px] border-2 border-transparent*/
-/*}*/
-
-/*.selectable-offset {*/
-/*	@apply outline-offset-[2px]*/
-/*}*/
-
-html:not([data-useragent*='Tizen']) .selectable {
-	@apply focus:border-primary-500 focus-visible:border-primary-500;
-}
-
-html[data-useragent*='Tizen'] .selectable {
-	@apply focus:border-primary-500 focus-within:border-primary-500;
-}
-
-.selectable {
-	@apply outline-none outline-0 border-2 border-[#00000000] transition-colors hover:border-primary-500;
-}
-
-.selectable:focus,
-.selectable:focus-within {
-	border-width: 2px;
-}
-
-.selectable-secondary {
-	@apply outline-none outline-0 border-2 transition-colors hover:border-primary-500;
-}
-
-html:not([data-useragent*='Tizen']) .selectable-secondary {
-	@apply focus-visible:border-primary-500;
-}
-
-html[data-useragent*='Tizen'] .selectable-secondary {
-	@apply focus-within:border-primary-500;
-}
-
-.selected {
-	@apply outline-none outline-0 border-2 border-primary-500;
-}
-
-.unselected {
-	@apply outline-none outline-0 border-2 border-transparent;
-}
-
-.peer-selectable {
-	@apply peer-focus-visible:outline outline-2 outline-primary-500 outline-offset-2;
-}
-
-.selectable-explicit {
-	@apply focus-within:outline outline-2 outline-[#f0cd6dc2] outline-offset-2;
-}
-
-.h5 {
-	@apply font-medium text-lg text-secondary-100;
-}
-
-.h4 {
-	@apply font-semibold text-xl text-secondary-100;
-}
-
-.h3 {
-	@apply font-semibold text-2xl text-secondary-100;
-}
-
-.h2 {
-	@apply font-semibold text-3xl text-secondary-100;
-}
-
-.h1 {
-	@apply font-semibold text-4xl text-secondary-100 tracking-wider;
-}
-
-.body {
-	@apply font-medium text-xl text-secondary-300;
-}
-
-.h-ghost {
-	@apply text-2xl font-semibold text-secondary-500;
-}
-
-.error {
-	@apply text-red-500;
+	--animation-timer: timer 1s linear;
+	--animation-marquee: marquee 20s linear infinite;
 }
 
 @media tv {
@@ -120,3 +52,4 @@ html[data-useragent*='Tizen'] .selectable-secondary {
 		font-size: 24px;
 	}
 }
+

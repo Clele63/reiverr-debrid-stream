@@ -12,6 +12,7 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 /config/*.sqlite
 /dist
+/core
 
 backend/plugins
 !backend/plugins/.gitkeep

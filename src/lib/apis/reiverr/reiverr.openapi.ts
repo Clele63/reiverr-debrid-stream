@@ -1663,11 +1663,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyGet
-		 * @request GET:/api/tmdb/v3/proxy/*
+		 * @request GET:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyGet: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'GET',
 				...params
 			}),
@@ -1676,11 +1676,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyPost
-		 * @request POST:/api/tmdb/v3/proxy/*
+		 * @request POST:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyPost: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'POST',
 				...params
 			}),
@@ -1689,11 +1689,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyPut
-		 * @request PUT:/api/tmdb/v3/proxy/*
+		 * @request PUT:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyPut: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'PUT',
 				...params
 			}),
@@ -1702,11 +1702,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyDelete
-		 * @request DELETE:/api/tmdb/v3/proxy/*
+		 * @request DELETE:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyDelete: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'DELETE',
 				...params
 			}),
@@ -1715,11 +1715,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyPatch
-		 * @request PATCH:/api/tmdb/v3/proxy/*
+		 * @request PATCH:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyPatch: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'PATCH',
 				...params
 			}),
@@ -1728,11 +1728,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyOptions
-		 * @request OPTIONS:/api/tmdb/v3/proxy/*
+		 * @request OPTIONS:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyOptions: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'OPTIONS',
 				...params
 			}),
@@ -1741,11 +1741,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxyHead
-		 * @request HEAD:/api/tmdb/v3/proxy/*
+		 * @request HEAD:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxyHead: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'HEAD',
 				...params
 			}),
@@ -1754,11 +1754,11 @@ export class Api<SecurityDataType extends unknown> extends HttpClient<SecurityDa
 		 * No description
 		 *
 		 * @name TmdbProxySearch
-		 * @request SEARCH:/api/tmdb/v3/proxy/*
+		 * @request SEARCH:/api/tmdb/v3/proxy/*path
 		 */
 		tmdbProxySearch: (params: RequestParams = {}) =>
 			this.request<void, any>({
-				path: `/api/tmdb/v3/proxy/*`,
+				path: `/api/tmdb/v3/proxy/*path`,
 				method: 'SEARCH',
 				...params
 			}),

@@ -62,7 +62,7 @@
 	}
 </script>
 
-<ActionsMenuContainer class="h-screen !px-0">
+<ActionsMenuContainer class="h-screen px-0!">
 	{#if selectedRow}
 		<!-- <div>
 			<h1>{selectedRow.label}</h1>
@@ -76,7 +76,7 @@
 
 		{#if selectedRow}
 			<div
-				class="space-y-4 rounded-2xl h-52 flex-shrink-0 flex flex-col justify-between bg-primary-200/10 p-8 mx-24"
+				class="space-y-4 rounded-2xl h-52 shrink-0 flex flex-col justify-between bg-primary-200/10 p-8 mx-24"
 			>
 				<div>
 					{#key selectedRow.label}

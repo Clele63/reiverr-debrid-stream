@@ -42,7 +42,7 @@ export class MediaSource {
   @Column({ default: false })
   adminControlled: boolean;
 
-  @ApiProperty({ required: false, type: 'object', additionalProperties: true })
+  @ApiProperty({ required: false, type: Object, additionalProperties: true })
   @Column('json', { default: '{}' })
   pluginSettings: SourceProviderSettings = {};
 

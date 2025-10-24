@@ -27,7 +27,7 @@ export class TmdbController {
 
   // @UseInterceptors(CacheInterceptor)
   // @CacheTTL(METADATA_CACHE_TTL)
-  @All('v3/proxy/*')
+  @All('v3/proxy/*path')
   async tmdbProxy(
     @Param() params: any,
     @Req() req: Request,

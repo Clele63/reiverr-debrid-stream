@@ -353,7 +353,7 @@ export class MediaSourcesController {
   }
 
   /** @deprecated */
-  @All([':sourceId/proxy', ':sourceId/proxy/*'])
+  @All([':sourceId/proxy', ':sourceId/proxy/*path'])
   async proxyHandler(
     @Param() params: any,
     @Query() query: any,

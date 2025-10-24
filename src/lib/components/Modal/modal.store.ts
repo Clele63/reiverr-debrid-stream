@@ -1,10 +1,10 @@
-import type { ComponentType, SvelteComponentTyped } from 'svelte';
+import type { Component } from 'svelte';
 import { derived, get, writable } from 'svelte/store';
 
 type ModalItem = {
 	id: symbol;
 	group: symbol;
-	component: ComponentType;
+	component: Component;
 	props: Record<string, any>;
 };
 
@@ -21,7 +21,7 @@ export function createModalStack() {
 	}
 
 	function create<P extends Record<string, any>>(
-		component: ComponentType<SvelteComponentTyped<P>>,
+		component: Component,
 		props: Omit<P, 'modal' | 'groupId' | 'modalId' | 'hidden'>,
 		group: symbol | undefined = undefined
 	) {

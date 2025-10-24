@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { addMessages, init, locale } from 'svelte-i18n';
+	import { addMessages, init, locale } from '../../lang/index.svelte';
 
 	import de from '../../lang/de.json';
 	import en from '../../lang/en.json';

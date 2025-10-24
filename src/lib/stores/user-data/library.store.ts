@@ -1,6 +1,5 @@
 import type { MovieUserDataDto, SeriesUserDataDto } from '$lib/apis/reiverr/reiverr.openapi';
-import { get_store_value as get } from 'svelte/internal';
-import { type Readable, writable } from 'svelte/store';
+import { type Readable, get, writable } from 'svelte/store';
 import { libraryRefresher } from '../data.store';
 import { reiverrApi, user } from '../user.store';
 

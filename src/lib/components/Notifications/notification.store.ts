@@ -1,10 +1,11 @@
-import type { ComponentProps, ComponentType, SvelteComponentTyped } from 'svelte';
+import type { ComponentProps, Component } from 'svelte';
 import { writable } from 'svelte/store';
 import Notification from './Notification.svelte';
+import NotificationStack from './NotificationStack.svelte';
 
-type NotificationItem<T extends SvelteComponentTyped = SvelteComponentTyped> = {
+type NotificationItem<T extends Component = Component> = {
 	id: symbol;
-	component: ComponentType<T>;
+	component: T;
 	props: ComponentProps<T>;
 };
 
@@ -33,12 +34,12 @@ function useNotificationStack() {
 export const notificationStack = useNotificationStack();
 export const createErrorNotification = (title: string, message?: string) => {
 	console.error(message);
-	notificationStack.create(Notification, {
+	notificationStack.create(NotificationStack, {
 		title: message ? title : 'Unexpected error occurred',
 		body: message ?? title,
 		type: 'error'
 	});
 };
 export const createInfoNotification = (title: string, message?: string) => {
-	notificationStack.create(Notification, { title, body: message });
+	notificationStack.create(NotificationStack, { title, body: message });
 };

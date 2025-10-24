@@ -24,9 +24,7 @@ export class MovieMetadata {
   @Column({ unique: true })
   tmdbId: string;
 
-  //
-
-  @ApiProperty({ required: false, type: 'object' })
+  @ApiProperty({ required: false, type: Object })
   @Column('json')
   tmdbMovie: TmdbMovieFull;
 
@@ -89,9 +87,7 @@ export class SeriesMetadata {
   @Column({ unique: true })
   tmdbId: string;
 
-  //
-
-  @ApiProperty({ required: false, type: 'object' })
+  @ApiProperty({ required: false, type: Object })
   @Column('json')
   tmdbSeries: TmdbSeriesFull;
 

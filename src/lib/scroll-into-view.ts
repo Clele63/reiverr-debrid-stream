@@ -1,4 +1,4 @@
-import { get_store_value as get } from 'svelte/internal';
+import { get } from 'svelte/store';
 import { localSettings } from './stores/localstorage.store';
 
 export type Offsets = Partial<

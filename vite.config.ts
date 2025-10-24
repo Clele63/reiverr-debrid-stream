@@ -4,6 +4,7 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 import viteLegacyPlugin from '@vitejs/plugin-legacy';
 import { readFileSync } from 'fs';
 import { fileURLToPath } from 'url';
+import tailwindcss from "@tailwindcss/vite";
 import path from 'path';
 
 const file = fileURLToPath(new URL('package.json', import.meta.url));
@@ -20,6 +21,7 @@ export default defineConfig({
 			// modernPolyfills: ['es/global-this']
 			modernPolyfills: true
 		}),
+		tailwindcss(),
 		svelte(),
 		viteSingleFile()
 	],
@@ -31,7 +33,8 @@ export default defineConfig({
 		alias: {
 			$lib: path.resolve(__dirname, './src/lib'),
 			$components: path.resolve(__dirname, './src/lib/components'),
-			$pages: path.resolve(__dirname, './src/lib/pages')
+			$pages: path.resolve(__dirname, './src/lib/pages'),
+			'#tailwind.css': './src/app.css'
 		}
 	}
 
